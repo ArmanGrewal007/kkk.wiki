@@ -1,3 +1,0 @@
-Why did I create this?
-
-I noticed all knights and knaves puzzles can be converted to a tautology using a biconditional operator and decided to code it ...
